@@ -19,6 +19,7 @@ Parameters:
   required: # 必填项
     - region
     - appName
+    - imageUrl
   properties:
     region:
       title: 地域
@@ -40,3 +41,8 @@ Parameters:
       type: string
       default: start-sae-php-image
       description: 应用名称，只能包含字母、数字、下划线和中划线。不能以数字、中划线开头。长度在 1-128 之间
+    imageUrl:
+      title: PHP 镜像地址
+      type: string
+      minLength: 1
+      description: 填写目标 SAE 应用可拉取的完整镜像地址和版本标签，部署前请先构建、测试并推送该版本。

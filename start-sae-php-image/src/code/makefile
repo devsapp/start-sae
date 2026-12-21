@@ -1,7 +1,7 @@
-latest_tag=registry.cn-hangzhou.aliyuncs.com/s-sae/php-demo:latest
+.PHONY: build push
 
 build:
-	docker build -t ${latest_tag} -f Dockerfile .
+	docker build --pull -t "$${IMAGE:?Set IMAGE to your registry path and tag}" .
 
 push:
-	docker push ${latest_tag}
+	docker push "$${IMAGE:?Set IMAGE to your registry path and tag}"

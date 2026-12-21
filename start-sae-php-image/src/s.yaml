@@ -11,7 +11,7 @@ services:
         appName: "{{appName}}"
         code:
           packageType: Image
-          imageUrl: registry.cn-hangzhou.aliyuncs.com/namespace4sae/php-demo:v1
+          imageUrl: "{{imageUrl}}"
         port: 80
         cpu: 500
         memory: 1024
